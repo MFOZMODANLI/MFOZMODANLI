@@ -69,10 +69,6 @@ What is Data Science – IBM
 Programming for Everybody – University of Michigan
 _________________________________________________________________________________________________
 
-GitHub Stats
-<p align="center"> <img height="150" src="https://github-readme-stats.vercel.app/api?username=MFOZMODANLI&show_icons=true&theme=tokyonight" /> <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MFOZMODANLI&layout=compact&theme=tokyonight" /> </p>
-_________________________________________________________________________________________________
-
 Connect With Me
 Email: fatihozmodanli@gmail.com
 LinkedIn: https://www.linkedin.com/in/mehmet-fatih-özmodanlı/
